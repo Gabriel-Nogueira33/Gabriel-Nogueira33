@@ -1,16 +1,29 @@
-## Hi there 👋
+# Gabriel Nogueira
 
-<!--
-**Gabriel-Nogueira33/Gabriel-Nogueira33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Analista de Dados Júnior | Power BI • SQL • Python • Excel • Automação**
 
-Here are some ideas to get you started:
+🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS) na Universidade Anhembi Morumbi
+📍 São Paulo, Brasil
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim
+
+Analista de dados júnior e estudante de ADS, com foco em transformar dados em decisões. Trabalho com dashboards, automação de rotinas e análise de dados, e gosto de construir projetos que unem dados e tecnologia.
+
+## Principais habilidades
+
+- **Power BI** — dashboards, modelagem e análise de dados
+- **SQL** — consultas e análise de dados
+- **Python** — automação e análise de dados
+- **Excel** — planilhas, fórmulas e análises
+- **Power Platform** — Power Automate e Power Apps
+- **Automação** — automação de rotinas e processos
+
+## Projetos em destaque
+
+- [dashboard-vendas-power-bi](https://github.com/Gabriel-Nogueira33/dashboard-vendas-power-bi) — Dashboard de vendas em Power BI
+- [pizzaria-paulistano-web](https://github.com/Gabriel-Nogueira33/pizzaria-paulistano-web) — Sistema de vendas para pizzaria (Next.js, TypeScript, Firebase e PWA)
+- [agenda-eventos-java](https://github.com/Gabriel-Nogueira33/agenda-eventos-java) — Agenda de eventos em Java
+
+## Contato
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-nogueira33/)
